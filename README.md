@@ -1,4 +1,4 @@
-#Automatic Intaking
+## Automatic Intaking
 
 
 Automatic intaking algorithm can be found in src/main/java/frc/robot/commands/IntakeCommands/AlignIntakeDrive.java
